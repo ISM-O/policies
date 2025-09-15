@@ -1,0 +1,43 @@
+Politique de Confidentialité
+Dernière mise à jour : [15 septembre 2025]
+
+Bienvenue sur [Nom de l'application] (« l’Application »). Nous accordons une grande importance à la confidentialité de vos données personnelles. Cette politique de confidentialité explique quelles informations nous collectons, comment nous les utilisons, et quels sont vos droits.
+
+1. Informations que nous collectons
+Lorsque vous utilisez notre application via Facebook, nous pouvons collecter les données suivantes :
+- Votre nom, prénom
+- Votre identifiant Facebook
+- Votre adresse e-mail
+- Votre photo de profil
+- Toute autre information que vous autorisez Facebook à partager avec nous
+
+2. Utilisation des données
+Les données collectées sont utilisées pour :
+- Vous authentifier et personnaliser votre expérience
+- Améliorer les fonctionnalités de l’application
+- Vous envoyer des notifications ou des mises à jour (si vous y consentez)
+
+3. Partage des données
+Nous ne vendons ni ne louons vos données personnelles. Nous pouvons partager vos informations uniquement dans les cas suivants :
+- Avec des prestataires techniques (hébergement, analytics) qui nous aident à faire fonctionner l’application
+- Si la loi nous y oblige (demande judiciaire, enquête, etc.)
+
+4. Sécurité
+Nous mettons en œuvre des mesures de sécurité techniques et organisationnelles pour protéger vos données contre tout accès non autorisé, perte ou divulgation.
+
+5. Vos droits
+Conformément à la réglementation en vigueur (notamment le RGPD si vous êtes en Europe), vous avez le droit de :
+- Accéder à vos données
+- Demander leur rectification ou suppression
+- Retirer votre consentement à tout moment
+
+Pour exercer ces droits, vous pouvez nous contacter à : [adresse e-mail de contact]
+
+6. Cookies et technologies similaires
+Notre application peut utiliser des cookies ou des technologies similaires pour améliorer votre expérience. Vous pouvez gérer vos préférences via les paramètres de votre navigateur ou de votre appareil.
+
+7. Modifications
+Nous pouvons mettre à jour cette politique de confidentialité. Toute modification sera publiée sur cette page avec la date de mise à jour.
+
+Contact :
+Pour toute question concernant cette politique, veuillez nous écrire à : [adresse e-mail]
